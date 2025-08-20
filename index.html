@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelancer Pro - Find Top Talent for Your Projects</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-green-700 mr-10">Freelancer<span class="text-green-500">Pro</span></div>
+                    <div class="hidden md:flex space-x-6">
+                        <a href="#" class="text-gray-700 hover:text-green-700">Find Work</a>
+                        <a href="#" class="text-gray-700 hover:text-green-700">Find Freelancers</a>
+                        <a href="#" class="text-gray-700 hover:text-green-700">How It Works</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="btn-outline px-4 py-2 rounded-md font-medium">Log In</button>
+                    <button class="btn-primary px-4 py-2 rounded-md font-medium">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h1 class="text-4xl font-bold text-gray-800 mb-4">Find the right freelance service, right away</h1>
+                <p class="text-xl text-gray-600 mb-8">Connect with skilled professionals for your project needs.</p>
+                <div class="relative max-w-xl mx-auto">
+                    <input type="text" placeholder="What service are you looking for?" 
+                           class="w-full px-6 py-4 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                    <button class="btn-primary absolute right-2 top-2 px-6 py-2 rounded-full font-medium">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Categories -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center section-title">Popular Categories</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <div class="category-card bg-white rounded-lg p-4 text-center cursor-pointer transition duration-300">
+                    <div class="w-16 h-16 mx-auto mb-3 bg-gray-100 rounded-full flex items-center justify-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3a88d3ab-cd22-4cc1-9266-708f29f0e08d.png" alt="Web development icon showing code brackets" class="w-8 h-8">
+                    </div>
+                    <h3 class="font-medium">Web Development</h3>
+                </div>
+                <div class="category-card bg-white rounded-lg p-4 text-center cursor-pointer transition duration-300">
+                    <div class="w-16 h-16 mx-auto mb-3 bg-gray-100 rounded-full flex items-center justify-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/96995704-39c3-4961-94f5-3778ce0d1a8e.png" alt="Mobile app development icon showing smartphone" class="w-8 h-8">
+                    </div>
+                    <h3 class="font-medium">Mobile Development</h3>
+                </div>
+                <div class="category-card bg-white rounded-lg p-4 text-center cursor-pointer transition duration-300">
+                    <div class="w-16 h-16 mx-auto mb-3 bg-gray-100 rounded-full flex items-center justify-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ed84b33e-3ed8-4a5a-9659-50df677cb43d.png" alt="Graphic design icon showing paintbrush" class="w-8 h-8">
+                    </div>
+                    <h3 class="font-medium">Graphic Design</h3>
+                </div>
+                <div class="category-card bg-white rounded-lg p-4 text-center cursor-pointer transition duration-300">
+                    <div class="w-16 h-16 mx-auto mb-3 bg-gray-100 rounded-full flex items-center justify-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/42edb860-4eb9-480f-876c-80a562b0d8e5.png" alt="Digital marketing icon showing megaphone" class="w-8 h-8">
+                    </div>
+                    <h3 class="font-medium">Digital Marketing</h3>
+                </div>
+                <div class="category-card bg-white rounded-lg p-4 text-center cursor-pointer transition duration-300">
+                    <div class="w-16 h-16 mx-auto mb-3 bg-gray-100 rounded-full flex items-center justify-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/850aa75d-5350-410f-88b9-8ffcba6ad374.png" alt="Writing icon showing pencil and paper" class="w-8 h-8">
+                    </div>
+                    <h3 class="font-medium">Writing</h3>
+                </div>
+                <div class="category-card bg-white rounded-lg p-4 text-center cursor-pointer transition duration-300">
+                    <div class="w-16 h-16 mx-auto mb-3 bg-gray-100 rounded-full flex items-center justify-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ae1efe9c-dbea-4508-a72b-44ea5a44d5cd.png" alt="Video editing icon showing film clapboard" class="w-8 h-8">
+                    </div>
+                    <h3 class="font-medium">Video Editing</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Freelancers -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center section-title">Top Freelancers</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Freelancer Card 1 -->
+                <div class="freelancer-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/563f102a-326f-4da4-80ab-df7c0e4e3b66.png" alt="Portfolio showcase of web developer with modern designs" class="w-full h-48 object-cover">
+                        <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5f0f1644-be32-4b1b-9128-118b16238815.png" alt="Professional headshot of senior web developer smiling" class="rounded-full border-4 border-white w-16 h-16">
+                        </div>
+                    </div>
+                    <div class="pt-10 pb-4 px-4 text-center">
+                        <h3 class="font-bold text-lg">Alex Johnson</h3>
+                        <p class="text-gray-500 text-sm mb-2">Senior Web Developer</p>
+                        <div class="flex justify-center mb-3">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="text-gray-600 ml-2">(128)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Specializing in React, Node.js, and modern web applications.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700 font-medium">$75/hr</span>
+                            <button class="btn-primary px-4 py-1 rounded-md text-sm">Hire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Freelancer Card 2 -->
+                <div class="freelancer-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6dc4d248-d549-4184-a18c-63d355cf5542.png" alt="Mobile app designs displayed on multiple devices" class="w-full h-48 object-cover">
+                        <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1bb270e5-fc05-4b91-ae3a-02fcce83f536.png" alt="Profile photo of mobile developer with glasses" class="rounded-full border-4 border-white w-16 h-16">
+                        </div>
+                    </div>
+                    <div class="pt-10 pb-4 px-4 text-center">
+                        <h3 class="font-bold text-lg">Maria Gonzalez</h3>
+                        <p class="text-gray-500 text-sm mb-2">Mobile App Developer</p>
+                        <div class="flex justify-center mb-3">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="text-gray-600 ml-2">(94)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Expert in Flutter, Swift, and Kotlin with 5+ years experience.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700 font-medium">$85/hr</span>
+                            <button class="btn-primary px-4 py-1 rounded-md text-sm">Hire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Freelancer Card 3 -->
+                <div class="freelancer-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/099ee4dd-8bd1-4684-a0b0-8b7d6ddb73a5.png" alt="Brand identity mockups for various companies" class="w-full h-48 object-cover">
+                        <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5faa92f4-5d08-4721-bfe2-60bcef80b298.png" alt="Designer profile photo with artistic background" class="rounded-full border-4 border-white w-16 h-16">
+                        </div>
+                    </div>
+                    <div class="pt-10 pb-4 px-4 text-center">
+                        <h3 class="font-bold text-lg">David Chen</h3>
+                        <p class="text-gray-500 text-sm mb-2">Graphic Designer</p>
+                        <div class="flex justify-center mb-3">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="text-gray-600 ml-2">(156)</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Creative designer specializing in branding and visual identity.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700 font-medium">$65/hr</span>
+                            <button class="btn-primary px-4 py-1 rounded-md text-sm">Hire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <button class="btn-outline px-6 py-2 rounded-md font-medium">Browse All Freelancers</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Listings -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center section-title">Featured Jobs</h2>
+            <div class="space-y-4 max-w-3xl mx-auto">
+                <!-- Job Card 1 -->
+                <div class="featured-job bg-white rounded-lg shadow-md p-6 border-l-4 border-green-500">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg mb-1">Build a React Native Mobile App</h3>
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">JavaScript</span>
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">React Native</span>
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">Mobile</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Looking for experienced React Native developer to build a fitness tracking app. Must have experience with Firebase integration and Redux.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 flex flex-col items-end">
+                            <span class="text-gray-700 font-bold mb-2">$2,000 - $3,500</span>
+                            <button class="btn-primary px-4 py-1 rounded-md text-sm">Apply</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="featured-job bg-white rounded-lg shadow-md p-6 border-l-4 border-green-500">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg mb-1">Website Redesign for SaaS Company</h3>
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">Web Design</span>
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">UI/UX</span>
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">Figma</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Need a designer to revamp our SaaS landing page and dashboard interface. Portfolio showcasing similar work required.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 flex flex-col items-end">
+                            <span class="text-gray-700 font-bold mb-2">$1,500 - $2,500</span>
+                            <button class="btn-primary px-4 py-1 rounded-md text-sm">Apply</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="featured-job bg-white rounded-lg shadow-md p-6 border-l-4 border-green-500">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg mb-1">Content Writer for Tech Blog</h3>
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">Writing</span>
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">Technical</span>
+                                <span class="bg-gray-100 text-gray-800 text-xs px-3 py-1 rounded-full">SEO</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Seeking experienced tech writer to produce 10 articles/month about AI and machine learning. Must understand technical concepts.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0 flex flex-col items-end">
+                            <span class="text-gray-700 font-bold mb-2">$30 - $50/article</span>
+                            <button class="btn-primary px-4 py-1 rounded-md text-sm">Apply</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <button class="btn-outline px-6 py-2 rounded-md font-medium">View All Jobs</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center section-title">How It Works</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg p-6 text-center shadow-sm">
+                    <div class="flex justify-center items-center w-16 h-16 mx-auto mb-4 rounded-full bg-green-100 text-green-700 font-bold text-xl">1</div>
+                    <h3 class="font-bold text-lg mb-2">Post a Project</h3>
+                    <p class="text-gray-600">Describe what you need done and set your budget. Our platform makes it easy to outline requirements.</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center shadow-sm">
+                    <div class="flex justify-center items-center w-16 h-16 mx-auto mb-4 rounded-full bg-green-100 text-green-700 font-bold text-xl">2</div>
+                    <h3 class="font-bold text-lg mb-2">Receive Proposals</h3>
+                    <p class="text-gray-600">Get competitive bids from skilled freelancers within hours. Review profiles, ratings and portfolios.</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 text-center shadow-sm">
+                    <div class="flex justify-center items-center w-16 h-16 mx-auto mb-4 rounded-full bg-green-100 text-green-700 font-bold text-xl">3</div>
+                    <h3 class="font-bold text-lg mb-2">Hire & Collaborate</h3>
+                    <p class="text-gray-600">Choose the right freelancer and manage the project through our secure workspace with payment protection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center section-title">Success Stories</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/264155f1-7236-4193-b32f-1d1eaa5b1367.png" alt="Headshot of satisfied client Sarah Mitchell" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sarah Mitchell</h4>
+                            <p class="text-gray-500 text-sm">Founder, GreenTech Solutions</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"FreelancerPro connected us with an amazing developer who built our MVP in record time. The platform's escrow payment system gave us peace of mind throughout the project."</p>
+                    <div class="flex">
+                        <span class="text-yellow-400">★★★★★</span>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2e15e6a9-f13e-4d07-b877-a2dc971851e7.png" alt="Portrait of freelancer Michael Rodriguez" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Michael Rodriguez</h4>
+                            <p class="text-gray-500 text-sm">Freelance UX Designer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Since joining FreelancerPro, I've worked with clients from 15 countries. The platform's rating system has helped me build credibility and attract premium projects."</p>
+                    <div class="flex">
+                        <span class="text-yellow-400">★★★★★</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-green-700">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">Ready to get started?</h2>
+            <p class="text-xl text-green-100 mb-8 max-w-2xl mx-auto">Join thousands of businesses and freelancers who collaborate successfully every day.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <button class="bg-white text-green-700 px-8 py-3 rounded-md font-bold hover:bg-gray-100 transition">Hire a Freelancer</button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-md font-bold hover:bg-green-800 transition">Apply as Freelancer</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-xl font-bold text-white mb-4">FreelancerPro</h4>
+                    <p class="mb-4">Connecting businesses with top freelance talent worldwide.</p>
+                    <div class="flex space-x-4">
+                        <a href="#"><img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e3b0ef18-133f-4509-9231-e2b44620139f.png" alt="Facebook social media icon" class="w-6 h-6"></a>
+                        <a href="#"><img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/accd46b4-5199-4498-a9b6-257024c8e6d2.png" alt="Twitter social media icon" class="w-6 h-6"></a>
+                        <a href="#"><img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/30f015d8-3a4f-44ae-9de2-32aa04f16f7d.png" alt="LinkedIn social media icon" class="w-6 h-6"></a>
+                        <a href="#"><img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c3746f39-9968-4aa3-be1e-19d61eca2965.png" alt="Instagram social media icon" class="w-6 h-6"></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-4">For Clients</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">How to Hire</a></li>
+                        <li><a href="#" class="hover:text-white">Talent Marketplace</a></li>
+                        <li><a href="#" class="hover:text-white">Project Catalog</a></li>
+                        <li><a href="#" class="hover:text-white">Hire Worldwide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-4">For Freelancers</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">How to Find Work</a></li>
+                        <li><a href="#" class="hover:text-white">Freelancer Dashboard</a></li>
+                        <li><a href="#" class="hover:text-white">Membership</a></li>
+                        <li><a href="#" class="hover:text-white">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-4">Resources</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Help & Support</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Guides</a></li>
+                        <li><a href="#" class="hover:text-white">Community</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p>© 2023 FreelancerPro. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Terms of Service</a>
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle functionality would go here
+        document.addEventListener('DOMContentLoaded', function() {
+            // Simple animation for the hero section
+            const heroTitle = document.querySelector('.hero-section h1');
+            if (heroTitle) {
+                heroTitle.style.opacity = '0';
+                heroTitle.style.transform = 'translateY(20px)';
+                heroTitle.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                
+                setTimeout(() => {
+                    heroTitle.style.opacity = '1';
+                    heroTitle.style.transform = 'translateY(0)';
+                }, 200);
+            }
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+            
+            // Job card hover effect
+            const jobCards = document.querySelectorAll('.featured-job');
+            jobCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.02)';
+                    this.style.transition = 'transform 0.3s ease';
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+            
+            // Freelancer card hover effect
+            const freelancerCards = document.querySelectorAll('.freelancer-card');
+            freelancerCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+

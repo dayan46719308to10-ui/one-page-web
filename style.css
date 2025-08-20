@@ -1,0 +1,62 @@
+        :root {
+            --primary: #14a800;
+            --secondary: #1d4354;
+            --accent: #f7faf7;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #0e8000;
+        }
+        
+        .btn-outline {
+            border: 1px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--accent);
+        }
+        
+        .category-card:hover {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .freelancer-card:hover {
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .hero-section {
+            background: linear-gradient(to right, rgba(245, 249, 250, 0.9), rgba(245, 249, 250, 0.9)), 
+                        url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5edb5c85-c1be-429b-ab57-a133915dbeeb.png') center/cover no-repeat;
+        }
+        
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary);
+            margin-top: 10px;
+        }
+        
+        /* Animation for featured jobs */
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(20, 168, 0, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(20, 168, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(20, 168, 0, 0); }
+        }
+        
+        .featured-job {
+            animation: pulse 2s infinite;
+        }
